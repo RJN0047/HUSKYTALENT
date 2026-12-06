@@ -1,0 +1,96 @@
+Uri: https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@700;800&display=swap
+File Name: C:\Downloaded Web Sites\www.huskytalent.com\css2
+Content Type: text/css
+
+Uri: https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYMZg.ttf
+File Name: C:\Downloaded Web Sites\www.huskytalent.com\s\inter\v20\UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYMZg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuGKYMZg.ttf
+File Name: C:\Downloaded Web Sites\www.huskytalent.com\s\inter\v20\UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuGKYMZg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuI6fMZg.ttf
+File Name: C:\Downloaded Web Sites\www.huskytalent.com\s\inter\v20\UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuI6fMZg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfMZg.ttf
+File Name: C:\Downloaded Web Sites\www.huskytalent.com\s\inter\v20\UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfMZg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/sora/v17/xMQOuFFYT72X5wkB_18qmnndmSe1mX-K.ttf
+File Name: C:\Downloaded Web Sites\www.huskytalent.com\s\sora\v17\xMQOuFFYT72X5wkB_18qmnndmSe1mX-K.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/sora/v17/xMQOuFFYT72X5wkB_18qmnndmSfSmX-K.ttf
+File Name: C:\Downloaded Web Sites\www.huskytalent.com\s\sora\v17\xMQOuFFYT72X5wkB_18qmnndmSfSmX-K.ttf
+Content Type: font/ttf
+
+Uri: https://www.huskytalent.com/
+File Name: C:\Downloaded Web Sites\www.huskytalent.com\index.htm
+Content Type: text/html
+
+Uri: https://www.huskytalent.com/logos/adt.png
+File Name: C:\Downloaded Web Sites\www.huskytalent.com\logos\adt.png
+Content Type: image/png
+
+Uri: https://www.huskytalent.com/logos/altagibre.png
+File Name: C:\Downloaded Web Sites\www.huskytalent.com\logos\altagibre.png
+Content Type: image/png
+
+Uri: https://www.huskytalent.com/logos/ATT-Deler-Logo.jpg
+File Name: C:\Downloaded Web Sites\www.huskytalent.com\logos\ATT-Deler-Logo.jpg
+Content Type: image/jpeg
+
+Uri: https://www.huskytalent.com/logos/brightspeed.png
+File Name: C:\Downloaded Web Sites\www.huskytalent.com\logos\brightspeed.png
+Content Type: image/png
+
+Uri: https://www.huskytalent.com/logos/DIRECT_TV.jpg
+File Name: C:\Downloaded Web Sites\www.huskytalent.com\logos\DIRECT_TV.jpg
+Content Type: image/jpeg
+
+Uri: https://www.huskytalent.com/logos/Earthlink.jpg
+File Name: C:\Downloaded Web Sites\www.huskytalent.com\logos\Earthlink.jpg
+Content Type: image/jpeg
+
+Uri: https://www.huskytalent.com/logos/Frontier.png
+File Name: C:\Downloaded Web Sites\www.huskytalent.com\logos\Frontier.png
+Content Type: image/png
+
+Uri: https://www.huskytalent.com/logos/Hawaiian Telecom.jpg
+File Name: C:\Downloaded Web Sites\www.huskytalent.com\logos\Hawaiian Telecom.jpg
+Content Type: image/jpeg
+
+Uri: https://www.huskytalent.com/logos/hugsnet.png
+File Name: C:\Downloaded Web Sites\www.huskytalent.com\logos\hugsnet.png
+Content Type: image/png
+
+Uri: https://www.huskytalent.com/logos/husky_white.png
+File Name: C:\Downloaded Web Sites\www.huskytalent.com\logos\husky_white.png
+Content Type: image/png
+
+Uri: https://www.huskytalent.com/logos/kinetic.png
+File Name: C:\Downloaded Web Sites\www.huskytalent.com\logos\kinetic.png
+Content Type: image/png
+
+Uri: https://www.huskytalent.com/logos/Metronet.png
+File Name: C:\Downloaded Web Sites\www.huskytalent.com\logos\Metronet.png
+Content Type: image/png
+
+Uri: https://www.huskytalent.com/logos/optimum.png
+File Name: C:\Downloaded Web Sites\www.huskytalent.com\logos\optimum.png
+Content Type: image/png
+
+Uri: https://www.huskytalent.com/logos/viasat.png
+File Name: C:\Downloaded Web Sites\www.huskytalent.com\logos\viasat.png
+Content Type: image/png
+
+Uri: https://www.huskytalent.com/logos/WOW.png
+File Name: C:\Downloaded Web Sites\www.huskytalent.com\logos\WOW.png
+Content Type: image/png
+
+Uri: https://www.huskytalent.com/logos/Ziply Fiber.png
+File Name: C:\Downloaded Web Sites\www.huskytalent.com\logos\Ziply Fiber.png
+Content Type: image/png
+
